@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Halleyx INVENTORY Manager </title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inventory Manager</h1>
+        
+        <form id="product-form">
+            <input type="text" id="name" placeholder="Name" required maxlength="100" />
+            <select id="category" required>
+                <option value="">Category</option>
+                <option value="electronics">Electronics</option>
+                <option value="books">Books</option>
+                <option value="clothing">Clothing</option>
+            </select>
+            <input type="number" id="price" placeholder="Price" min="0" required />
+            <input type="number" id="stock" placeholder="Stock" min="0" required />
+            <button type="submit">Add Product</button>
+        </form>
+
+        <table id="product-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
